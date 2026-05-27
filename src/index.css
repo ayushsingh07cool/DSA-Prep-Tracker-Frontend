@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply bg-surface-900 text-slate-100 font-body;
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-surface-800;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-surface-500 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-500;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface-800 border border-surface-600 rounded-xl;
+  }
+
+  .btn-primary {
+    @apply bg-accent-cyan text-surface-900 font-semibold px-4 py-2 rounded-lg
+           hover:bg-cyan-300 transition-all duration-200 text-sm;
+  }
+
+  .btn-secondary {
+    @apply bg-surface-600 text-slate-200 font-medium px-4 py-2 rounded-lg
+           hover:bg-surface-500 transition-all duration-200 text-sm border border-surface-500;
+  }
+
+  .btn-danger {
+    @apply bg-red-500/10 text-red-400 font-medium px-4 py-2 rounded-lg
+           hover:bg-red-500/20 transition-all duration-200 text-sm border border-red-500/30;
+  }
+
+  .input {
+    @apply bg-surface-700 border border-surface-500 rounded-lg px-3 py-2
+           text-slate-100 placeholder-slate-500 text-sm
+           focus:outline-none focus:border-accent-cyan focus:ring-1 focus:ring-accent-cyan/30
+           transition-all duration-200 w-full;
+  }
+
+  .label {
+    @apply text-xs font-medium text-slate-400 uppercase tracking-wider mb-1 block;
+  }
+
+  .badge-easy {
+    @apply bg-green-500/15 text-green-400 text-xs font-semibold px-2 py-0.5 rounded-full border border-green-500/25;
+  }
+
+  .badge-medium {
+    @apply bg-yellow-500/15 text-yellow-400 text-xs font-semibold px-2 py-0.5 rounded-full border border-yellow-500/25;
+  }
+
+  .badge-hard {
+    @apply bg-red-500/15 text-red-400 text-xs font-semibold px-2 py-0.5 rounded-full border border-red-500/25;
+  }
+
+  .badge-status-not {
+    @apply bg-slate-500/15 text-slate-400 text-xs font-medium px-2 py-0.5 rounded-full;
+  }
+
+  .badge-status-solved {
+    @apply bg-cyan-500/15 text-cyan-400 text-xs font-medium px-2 py-0.5 rounded-full;
+  }
+
+  .badge-status-revised {
+    @apply bg-purple-500/15 text-purple-400 text-xs font-medium px-2 py-0.5 rounded-full;
+  }
+}
